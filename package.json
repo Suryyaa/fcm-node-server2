@@ -1,0 +1,13 @@
+{
+    "name": "notification-server",
+    "version": "1.0.0",
+    "description": "Standalone FCM notification trigger processor",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "dotenv": "^16.4.7",
+        "firebase-admin": "^12.7.0"
+    }
+}
